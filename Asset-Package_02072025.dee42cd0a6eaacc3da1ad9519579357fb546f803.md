@@ -4,7 +4,7 @@
 [Asset-Package_02072025.dee42cd0a6eaacc3da1ad9519579357fb546f803](https://d1.awsstatic.com/webteam/architecture-icons/q1-2025/Asset-Package_02072025.dee42cd0a6eaacc3da1ad9519579357fb546f803.zip)
 
 ## Updated
-2025-10-06 00:22:00 UTC
+2025-10-13 00:23:33 UTC
 
 ## Resource Icons
 - [Resource Icons: Analytics](Asset-Package_02072025.dee42cd0a6eaacc3da1ad9519579357fb546f803_Resource-Icons_Analytics)
